@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
+    "ollama": "^0.6.4",
     "zod": "^4.6.7"
   }
 }

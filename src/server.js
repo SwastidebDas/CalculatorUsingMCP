@@ -27,6 +27,7 @@ server.registerTool(
         }
     },
     async ({ a, b }) => {
+        console.error("Inside the addition tool handler");
         const result = add(a, b);
 
         return {
@@ -51,6 +52,7 @@ server.registerTool(
         }
     },
     async ({ a, b }) => {
+        console.error("Inside the subtraction tool handler");
         const result = sub(a, b);
 
         return {
@@ -75,6 +77,7 @@ server.registerTool(
         }
     },
     async ({ a, b }) => {
+        console.error("Inside the multiplication tool handler");
         const result = multiply(a, b);
 
         return {
@@ -99,6 +102,7 @@ server.registerTool(
         }
     },
     async ({ a, b }) => {
+        console.error("Inside the division tool handler");
         const result = divide(a, b);
 
         return {
